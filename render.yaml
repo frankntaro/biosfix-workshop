@@ -1,6 +1,5 @@
 # Render Blueprint: https://render.com/docs/blueprint-spec
-# Connect repo frankntaro/biosfix-workshop → New Blueprint → apply this file.
-# After deploy: set FRONTEND_ORIGIN on the API to your static site URL (see README).
+
 
 databases:
   - name: biosfix-db
@@ -39,7 +38,7 @@ services:
       - key: TEXTBEE_DEFAULT_COUNTRY_CODE
         value: "255"
 
-  # Static sites: do not set `plan` (not valid for runtime: static; site is free by default)
+  
   - type: web
     name: biosfix-web
     runtime: static
